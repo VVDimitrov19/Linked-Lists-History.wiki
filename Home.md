@@ -20,7 +20,7 @@
 </tr>
 
 <tr>
-<td><a href = "https://github.com/TNKompanska19/maze-game-project/wiki/Authors">Authors</a></td>
+<td><a href = "https://github.com/VVDimitrov19/Linked-Lists-History/wiki/Authors">Authors</a></td>
 <td>3</td>
 </tr>
 
