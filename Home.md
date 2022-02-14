@@ -29,4 +29,9 @@
 <td>4</td>
 </tr>
 
+<tr> 
+<td><a href = "https://github.com/VVDimitrov19/Linked-Lists-History/wiki/Stages-of-realization"> Stages of realization </a></td>
+<td>5</td>
+</tr>
+
 </table>
