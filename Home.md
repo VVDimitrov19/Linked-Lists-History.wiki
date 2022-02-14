@@ -10,7 +10,7 @@
 </tr>
 
 <tr>
-<td><a href = "https://github.com/TNKompanska19/maze-game-project/wiki">Home</a></td>
+<td><a href = "https://github.com/VVDimitrov19/Linked-Lists-History/wiki">Home</a></td>
 <td>1</td>
 </tr>
 
