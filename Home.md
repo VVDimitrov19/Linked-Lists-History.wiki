@@ -25,7 +25,7 @@
 </tr>
 
 <tr> 
-<td><a href = "https://github.com/TNKompanska19/maze-game-project/wiki/Functions-we-used"> Functions we used </a></td>
+<td><a href = "https://github.com/VVDimitrov19/Linked-Lists-History/wiki/Interface-and-functionalities"> Interface and functionalities </a></td>
 <td>4</td>
 </tr>
 
